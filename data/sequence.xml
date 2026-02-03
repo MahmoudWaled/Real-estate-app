@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data>
+        <record id="property_sequence" model="ir.sequence">
+            <field name="name">Property Sequence</field>
+            <field name="code">property_sequence</field>
+            <field name="prefix">PRT</field>
+            <field name="padding">6</field>
+        </record>
+    </data>
+
+</odoo>

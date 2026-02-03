@@ -1,0 +1,651 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* app_one
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-01 14:48+0000\n"
+"PO-Revision-Date: 2026-02-01 14:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: app_one
+#: model:ir.actions.act_window,name:app_one.owner_action
+msgid " owner action "
+msgstr "المالك"
+
+#. module: app_one
+#: model:ir.actions.act_window,name:app_one.property_action
+msgid " property action "
+msgstr "الشقة"
+
+#. module: app_one
+#: model:ir.actions.act_window,name:app_one.tag_action
+msgid " tag action "
+msgstr "التاج"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_state
+msgid "Activity State"
+msgstr "الحالة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "ايقونة الحالة"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "Additional info"
+msgstr "معلومات إضافية"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_owner__address
+#: model:ir.model.fields,field_description:app_one.field_property__owner_address
+msgid "Address"
+msgstr "العنوان"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property_line__area
+msgid "Area"
+msgstr "المساحة"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "Area(m2)"
+msgstr "المساحة (متر مربع)"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__bedrooms
+msgid "Bedrooms"
+msgstr "الغرف"
+
+#. module: app_one
+#: model:res.groups,comment:app_one.property_user_group
+msgid "Can view and create properties"
+msgstr "يمكنه عرض وإنشاء العقارات"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.change_state_view_form
+msgid "Cancel"
+msgstr "الغاء"
+
+#. module: app_one
+#: model:ir.actions.act_window,name:app_one.change_state_wizard_action
+msgid "Change state"
+msgstr "تغيير الحالة"
+
+#. module: app_one
+#: model:ir.actions.server,name:app_one.property_closed_action_server
+#: model:ir.model.fields.selection,name:app_one.selection__change_state__state__closed
+#: model:ir.model.fields.selection,name:app_one.selection__property__state__closed
+msgid "Closed"
+msgstr "مغلق"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_tag__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.change_state_view_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__create_uid
+#: model:ir.model.fields,field_description:app_one.field_owner__create_uid
+#: model:ir.model.fields,field_description:app_one.field_property__create_uid
+#: model:ir.model.fields,field_description:app_one.field_property_history__create_uid
+#: model:ir.model.fields,field_description:app_one.field_property_line__create_uid
+#: model:ir.model.fields,field_description:app_one.field_tag__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__create_date
+#: model:ir.model.fields,field_description:app_one.field_owner__create_date
+#: model:ir.model.fields,field_description:app_one.field_property__create_date
+#: model:ir.model.fields,field_description:app_one.field_property_history__create_date
+#: model:ir.model.fields,field_description:app_one.field_property_line__create_date
+#: model:ir.model.fields,field_description:app_one.field_tag__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__date_availability
+msgid "Date Availability"
+msgstr "تاريخ التوفر"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__description
+#: model:ir.model.fields,field_description:app_one.field_property_line__description
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "Description"
+msgstr "الوصف"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__diff
+msgid "Diff"
+msgstr "الفرق"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__display_name
+#: model:ir.model.fields,field_description:app_one.field_owner__display_name
+#: model:ir.model.fields,field_description:app_one.field_property__display_name
+#: model:ir.model.fields,field_description:app_one.field_property_history__display_name
+#: model:ir.model.fields,field_description:app_one.field_property_line__display_name
+#: model:ir.model.fields,field_description:app_one.field_sale_order__display_name
+#: model:ir.model.fields,field_description:app_one.field_tag__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__change_state__state__draft
+#: model:ir.model.fields.selection,name:app_one.selection__property__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__property__garden_orientation__east
+msgid "East"
+msgstr "شرق"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__expected_price
+msgid "Expected Price"
+msgstr "السعر المتوقع"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__expected_selling_date
+msgid "Expected Selling Date"
+msgstr "تاريخ البيع المتوقع"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__facades
+msgid "Facades"
+msgstr "الواجهات"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font awesome مثال: fa-tasks"
+
+#. module: app_one
+#: model:res.groups,comment:app_one.property_manager_group
+msgid "Full access to properties"
+msgstr "وصول كامل للعقارات"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__garage
+msgid "Garage"
+msgstr "مرآب"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__garden
+msgid "Garden"
+msgstr "حديقة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__garden_area
+msgid "Garden Area"
+msgstr "مساحة الحديقة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__garden_orientation
+msgid "Garden Orientation"
+msgstr "اتجاه الحديقة"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "General info"
+msgstr "معلومات عامة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__id
+#: model:ir.model.fields,field_description:app_one.field_owner__id
+#: model:ir.model.fields,field_description:app_one.field_property__id
+#: model:ir.model.fields,field_description:app_one.field_property_history__id
+#: model:ir.model.fields,field_description:app_one.field_property_line__id
+#: model:ir.model.fields,field_description:app_one.field_sale_order__id
+#: model:ir.model.fields,field_description:app_one.field_tag__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_exception_icon
+msgid "Icon"
+msgstr "أيقونة"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "الأيقونة للإشارة إلى نشاط مستثنى."
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، فإن الرسائل الجديدة تتطلب انتباهك."
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__message_has_error
+#: model:ir.model.fields,help:app_one.field_property__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، فإن بعض الرسائل بها خطأ في التسليم."
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__is_late
+msgid "Is Late"
+msgstr "متأخر"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__write_uid
+#: model:ir.model.fields,field_description:app_one.field_owner__write_uid
+#: model:ir.model.fields,field_description:app_one.field_property__write_uid
+#: model:ir.model.fields,field_description:app_one.field_property_history__write_uid
+#: model:ir.model.fields,field_description:app_one.field_property_line__write_uid
+#: model:ir.model.fields,field_description:app_one.field_tag__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__write_date
+#: model:ir.model.fields,field_description:app_one.field_owner__write_date
+#: model:ir.model.fields,field_description:app_one.field_property__write_date
+#: model:ir.model.fields,field_description:app_one.field_property_history__write_date
+#: model:ir.model.fields,field_description:app_one.field_property_line__write_date
+#: model:ir.model.fields,field_description:app_one.field_tag__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__line_ids
+msgid "Line"
+msgstr "بند"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__living_area
+msgid "Living Area"
+msgstr "منطقة المعيشة"
+
+#. module: app_one
+#: model:res.groups,name:app_one.property_manager_group
+msgid "Manager group"
+msgstr "مجموعة المديرين"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسائل"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_owner__name
+#: model:ir.model.fields,field_description:app_one.field_property__name
+#: model:ir.model.fields,field_description:app_one.field_tag__name
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "Name"
+msgstr "الاسم"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property_history__new_status
+msgid "New Status"
+msgstr "الحالة الجديدة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__property__garden_orientation__north
+msgid "North"
+msgstr "شمال"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property_history__old_status
+msgid "Old Status"
+msgstr "الحالة القديمة"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__owner_id
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "Owner"
+msgstr "المالك"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__change_state__state__pending
+#: model:ir.model.fields.selection,name:app_one.selection__property__state__pending
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_form
+msgid "Pending"
+msgstr "معلق"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_owner__phone
+#: model:ir.model.fields,field_description:app_one.field_property__owner_phone
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__postcode
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "Postcode"
+msgstr "الرمز البريدي"
+
+#. module: app_one
+#: model:ir.ui.menu,name:app_one.properties_menu
+#: model:ir.ui.menu,name:app_one.property_menu_item
+msgid "Properties"
+msgstr "العقارات"
+
+#. module: app_one
+#: model:ir.ui.menu,name:app_one.property_history_menu_item
+msgid "Properties history"
+msgstr "سجل العقارات"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_property
+#: model:ir.model.fields,field_description:app_one.field_change_state__property_id
+#: model:ir.model.fields,field_description:app_one.field_owner__property_ids
+#: model:ir.model.fields,field_description:app_one.field_property_history__property_id
+#: model:ir.model.fields,field_description:app_one.field_property_line__property_id
+#: model:ir.model.fields,field_description:app_one.field_sale_order__property_id
+#: model:ir.model.fields,field_description:app_one.field_tag__property_ids
+msgid "Property"
+msgstr "عقار"
+
+#. module: app_one
+#: model:ir.actions.report,name:app_one.property_report
+msgid "Property Report"
+msgstr "تقرير العقار"
+
+#. module: app_one
+#: model:ir.actions.act_window,name:app_one.property_history_action
+msgid "Property history action"
+msgstr "إجراء سجل العقار"
+
+#. module: app_one
+#: model:ir.ui.menu,name:app_one.real_estate_root_menu
+#: model:res.groups.privilege,name:app_one.real_state_privilege
+msgid "Real Estate"
+msgstr "عقارات"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__reason
+#: model:ir.model.fields,field_description:app_one.field_property_history__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__ref
+msgid "Ref"
+msgstr "رقم مرجعي"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__selling_price
+msgid "Selling Price"
+msgstr "سعر البيع"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__change_state__state__sold
+#: model:ir.model.fields.selection,name:app_one.selection__property__state__sold
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_form
+msgid "Sold"
+msgstr "مباع"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__property__garden_orientation__south
+msgid "South"
+msgstr "جنوب"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_change_state__state
+#: model:ir.model.fields,field_description:app_one.field_property__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تجاوز تاريخ الاستحقاق\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__tag_ids
+msgid "Tag"
+msgstr "وسم"
+
+#. module: app_one
+#: model:ir.model.constraint,message:app_one.constraint_property_name_unique
+msgid "The Internal Reference must be unique!"
+msgstr "يجب أن يكون الرقم المرجعي الداخلي فريداً!"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط المستثنى في السجل."
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property_history__user_id
+msgid "User"
+msgstr "المستخدم"
+
+#. module: app_one
+#: model:res.groups,name:app_one.property_user_group
+msgid "User group"
+msgstr "مجموعة المستخدمين"
+
+#. module: app_one
+#: model:ir.model.fields,field_description:app_one.field_property__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع الإلكتروني"
+
+#. module: app_one
+#: model:ir.model.fields,help:app_one.field_property__website_message_ids
+msgid "Website communication history"
+msgstr "سجل تواصل الموقع الإلكتروني"
+
+#. module: app_one
+#: model:ir.model.fields.selection,name:app_one.selection__property__garden_orientation__west
+msgid "West"
+msgstr "غرب"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_form
+msgid "bedrooms"
+msgstr "غرف النوم"
+
+#. module: app_one
+#: model:ir.actions.server,name:app_one.change_state_action_server
+msgid "change state"
+msgstr "تغيير الحالة"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_change_state
+msgid "change.state"
+msgstr "تغيير.الحالة"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_form
+msgid "details"
+msgstr "التفاصيل"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.owner_view_form
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_form
+msgid "general info"
+msgstr "معلومات عامة"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_owner
+msgid "owner Model"
+msgstr "نموذج المالك"
+
+#. module: app_one
+#: model:ir.ui.menu,name:app_one.owner_menu_item
+#: model:ir.ui.menu,name:app_one.owners_menu
+msgid "owners"
+msgstr "الملاك"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_report_template
+msgid "phone"
+msgstr "الهاتف"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.owner_view_form
+msgid "properties"
+msgstr "العقارات"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_property_history
+msgid "property History"
+msgstr "سجل العقار"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_property_line
+msgid "property.line"
+msgstr "بند العقار"
+
+#. module: app_one
+#: model:ir.actions.server,name:app_one.check_selling_date_cron_ir_actions_server
+msgid "property: check selling date"
+msgstr "العقار: التحقق من تاريخ البيع"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_form
+msgid "send to draft"
+msgstr "إرسال للمسودة"
+
+#. module: app_one
+#: model:ir.model,name:app_one.model_tag
+msgid "tag Model"
+msgstr "نموذج الوسم"
+
+#. module: app_one
+#: model:ir.ui.menu,name:app_one.tag_menu_item
+#: model:ir.ui.menu,name:app_one.tags_menu
+msgid "tags"
+msgstr "الوسوم"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_search_fixed
+msgid "with garage"
+msgstr "بمرآب"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_search_fixed
+msgid "with garden"
+msgstr "بحديقة"
+
+#. module: app_one
+#: model_terms:ir.ui.view,arch_db:app_one.property_view_search_fixed
+msgid "without garden"
+msgstr "بدون حديقة"

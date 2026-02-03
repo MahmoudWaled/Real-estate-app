@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_property_user,access_property_user,model_property,property_user_group,1,0,0,0
+access_property_manager,access_property_manager,model_property,property_manager_group,1,1,1,1
+access_owner_user,access_owner_user,model_owner,property_user_group,1,0,0,0
+access_owner_manager,access_owner_manager,model_owner,property_manager_group,1,1,1,1
+access_tag_user,access_tag_user,model_tag,property_user_group,1,0,0,0
+access_tag_manager,access_tag_manager,model_tag,property_manager_group,1,1,1,1
+access_property_line_user,access_property_line_user,model_property_line,property_user_group,1,0,0,0
+access_property_line_manager,access_property_line_manager,model_property_line,property_manager_group,1,1,1,1
+access_property_history_user,access_property_history_user,model_property_history,property_user_group,1,0,0,0
+access_property_history_manager,access_property_history_manager,model_property_history,property_manager_group,1,1,1,1
+access_change_state_user,access_change_state_user,model_change_state,property_user_group,1,0,0,0
+access_change_state_manager,access_change_state_manager,model_change_state,property_manager_group,1,1,1,1

@@ -1,0 +1,8 @@
+.header_custom_style table thead > tr > th {
+    background-color: teal !important;
+    color : white !important;
+}
+
+.header_custom_style table thead > tr > th:nth-child(2) {
+width: 250px !important;
+}
